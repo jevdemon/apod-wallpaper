@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.2.0 (2026-12-06)
+
+- New optional floating info window (`-InfoWindow`) showing the date, title, explanation with its links, and credits for the current picture. Click the caption bar to collapse or expand it (the ✕ collapses rather than closes; Exit is on the right-click menu), drag to move, stays at the bottom of the window stack like a desktop widget, remembers its position, right-click menu. `-Install -InfoWindow` opens it at every sign-in through a second scheduled task, **APOD Wallpaper Info Window**.
+- Each run now writes `today.json` (details with links and credits) alongside `today.txt`. On video days it's written too, so the info window can show the video's description.
+- The title is now read from the APOD block that holds the explanation, which works on both image and video days.
+- `-Uninstall` removes both scheduled tasks.
+- On video days, walks back through the APOD archive (up to 14 days) to the most recent photo, uses it as the wallpaper, and shows a popup naming today's video and the date being shown. The info window shows that day's details with a note linking to today's video. Previously the wallpaper was left unchanged.
+- Rerun days now get the real APOD date (from the page's Date row or the archive listing) instead of the original article's date from its URL, so files and the info window show the right day.
+
 ## 1.1.0 (2026-10-29)
 
 - On video days, shows an informational popup saying the wallpaper will stay the same, instead of skipping silently. Shares the once-per-day popup limit with failure alerts.
