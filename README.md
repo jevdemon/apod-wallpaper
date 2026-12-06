@@ -1,5 +1,7 @@
 # APOD Wallpaper for Windows
 
+<img width="1917" height="1072" alt="image" src="https://github.com/user-attachments/assets/9138a34d-b6c7-46d9-b272-47d45ea087fd" />
+
 Sets your Windows desktop wallpaper to NASA's [Astronomy Picture of the Day](https://science.nasa.gov/apod/) every morning. It's one PowerShell script with no installer, no API key, and no tray app.
 
 ## Why this exists
